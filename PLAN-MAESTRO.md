@@ -1,18 +1,32 @@
-# Plan Maestro del laboratorio
+# Plan Maestro · 100 desarrollos
 
-[Volver al catálogo](README.md) · [Ver comprobaciones](VERIFICACION.md)
+[Volver al laboratorio](README.md) · [Ver pruebas y resultados](VERIFICACION.md) · [Proponer una mejora](CONTRIBUTING.md)
 
-El laboratorio se organiza por lenguaje o entorno de ejecución. El nivel va dentro de cada proyecto: así se puede seguir una ruta sin duplicar los ejercicios en distintas carpetas.
+Conservamos la numeración de la lista original, del **001 al 100**. **Hola, mundo** es el ejercicio de arranque **000** y queda fuera del conteo. **001 · Calculadora** está publicado en 11 rutas: es un desarrollo con varias implementaciones, no 11 desarrollos distintos.
 
-| Nivel | Enfoque | Entrega | Estado |
-|---|---|---|---|
-| Básico | Aprendizaje | 01 · Hola, mundo: salida mínima | Incluida en las 11 rutas |
-| Básico | Aprendizaje | 02 · Calculadora: cuatro operaciones y divisor cero | Incluida en las 11 rutas |
-| Básico | Implementación | Gestor de gastos y conversor de CSV | Propuestos |
-| Intermedio | Caso de mercado | Inventario en C# y SQLite: entradas, retiros e historial | Propuesto después del bloque inicial |
-| Intermedio | Caso de mercado | Mesa de ayuda: tickets, filtros y cambios de estado | Propuesto |
-| Avanzado | Caso de mercado | Agenda multiusuario y pedidos con inventario | Propuestos |
+| Nivel | Desarrollos | Publicados | Completos |
+|---|---:|---:|---:|
+| [Fundamentos y lógica](plan/01-fundamentos.md) | 001–025 | 1 de 25 | 0 de 25 |
+| [Datos, archivos y programación orientada a objetos](plan/02-datos-y-archivos.md) | 026–050 | 0 de 25 | 0 de 25 |
+| [Web, API y bases de datos](plan/03-web-y-datos.md) | 051–075 | 0 de 25 | 0 de 25 |
+| [Arquitectura y tiempo real](plan/04-arquitectura.md) | 076–100 | 0 de 25 | 0 de 25 |
+| **Total** | **100** | **1 publicado, 99 por publicar** | **0 de 100** |
 
-Para pasar un proyecto a **validado**: instrucciones que parten de cero, datos ficticios, código que se puede ejecutar, caso normal y caso límite comprobados, y evidencia del resultado. Si falta un entorno, deja el motivo visible y no marques esa ruta como validada.
+Cada nivel tiene **25 casillas**. Marcamos una cuando el código y las instrucciones estén publicados, las pruebas comprometidas hayan pasado y se pueda revisar la evidencia. **001** sigue sin marcar: una parte de sus rutas ya se ejecutó, pero quedan validaciones pendientes.
 
-Cada cambio verificable puede tener su propia incidencia y propuesta de cambio. Una revisión formal se reserva para cambios donde otra persona pueda aportar un criterio independiente.
+## Próximo bloque
+
+1. **002 Conversor de unidades:** empieza con temperatura y comprueba conversiones de ida y vuelta.
+2. **003 Palíndromos:** normaliza el texto antes de compararlo.
+3. **004 Generador de contraseñas:** usa la biblioteca del lenguaje, sin almacenar claves.
+4. **005 Contador de texto:** define qué cuenta como palabra antes de medir.
+
+La comprobación por motor de **001** sigue en paralelo. Más adelante reutilizaremos lo aprendido: **026 Tareas → 057 API → 061 Kanban**, **029 Inventario → 067 Tablero de indicadores** y **056 Autenticación → 076 Chat → 077 Pizarra → 078 Editor**. El gestor de gastos quedó como **028**, el conversor CSV/JSON como **030** y la mesa de ayuda como **068**.
+
+## Dónde va el código y qué significa cada estado
+
+- La organización física sigue siendo **por lenguaje** dentro de `lenguajes/`; los niveles son índices, no copias del código. La ruta recomendada se puede ampliar si otra implementación enseña algo distinto.
+- Cada desarrollo debe explicar **por qué**, **para qué**, **cómo** y **cuándo usarlo**. Debe incluir instrucciones, ejemplos, un caso normal, un caso límite y evidencia reproducible.
+- **Pendiente**: solo está en el plan. **En desarrollo**: hay trabajo sin publicar. **Publicado**: código e instrucciones están en `main`. **Validado**: se ejecutaron las pruebas pertinentes y se documentaron sus resultados. En una práctica con varias rutas, cada ruta conserva su propio estado.
+- Aplicaciones con archivos, pagos, red, credenciales o notificaciones se prueban en local o en simulaciones autorizadas, con datos ficticios, sin gastos ni efectos sobre terceros.
+- Incidencias, propuestas y revisiones se abren cuando haya trabajo concreto y una comprobación útil, no para llenar el calendario.
