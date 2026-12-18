@@ -1,0 +1,22 @@
+\documentclass{article}
+\ExplSyntaxOn
+\NewDocumentCommand{\Calculadora}{mm}
+  {
+    \begin{tabular}{ll}
+    Suma & \fp_eval:n { (#1) + (#2) } \\
+    Resta & \fp_eval:n { (#1) - (#2) } \\
+    Multiplicación & \fp_eval:n { (#1) * (#2) } \\
+    División & \fp_compare:nTF { (#2) = 0 }
+      { no~definida }
+      { \fp_eval:n { (#1) / (#2) } }
+    \end{tabular}
+  }
+\ExplSyntaxOff
+\begin{document}
+\section*{Calculadora básica}
+Cambia los dos números de la instrucción para probar otro caso.
+\subsection*{Caso normal: 10 y 4}
+\Calculadora{10}{4}
+\subsection*{Caso límite: 10 y 0}
+\Calculadora{10}{0}
+\end{document}
