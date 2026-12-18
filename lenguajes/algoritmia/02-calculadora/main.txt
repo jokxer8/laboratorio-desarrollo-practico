@@ -1,0 +1,11 @@
+Inicio
+    Leer a, b como números
+    Escribir "Suma:", a + b
+    Escribir "Resta:", a - b
+    Escribir "Multiplicación:", a * b
+    Si b = 0 Entonces
+        Escribir "División: no definida"
+    SiNo
+        Escribir "División:", a / b
+    FinSi
+Fin
