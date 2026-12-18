@@ -10,8 +10,8 @@ Aprendizaje: entradas, valores, decisiones y ciclos.
   - **Ruta:** 11 rutas publicadas. **Estado:** [Publicado: 4 ejecutadas, 1 revisada manualmente y 6 pendientes](../VERIFICACION.md).
   - **Comprobación:** 10 y 4 produce 14, 6, 40 y 2.5; divisor cero controlado.
 
-- [ ] **002** · **Conversor de unidades**. Primera entrega: temperatura (Celsius, Fahrenheit y Kelvin). Longitud y peso quedan como extensiones opcionales.
-  - **Ruta:** [C#](../lenguajes/csharp/03-conversor-temperatura/README.md). **Estado:** Publicado; comprobar resultado de ejecución.
+- [x] **002** · **Conversor de unidades**. Primera entrega: temperatura (Celsius, Fahrenheit y Kelvin). Longitud y peso quedan como extensiones opcionales.
+  - **Ruta:** [C#](../lenguajes/csharp/03-conversor-temperatura/README.md). **Estado:** Validado: [22 comprobaciones aprobadas](https://github.com/jokxer8/laboratorio-desarrollo-practico/actions/runs/50339080939).
   - **Comprobación:** 0 °C da 32 °F y 273,15 K; verifica ida y vuelta y rechaza temperaturas por debajo del cero absoluto.
 
 - [ ] **003** · **Verificador de palíndromos**. Comprobar si una palabra o frase se lee igual al revés.

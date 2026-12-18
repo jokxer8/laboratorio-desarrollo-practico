@@ -30,3 +30,10 @@ python3 pruebas/verificar_conversor_temperatura.py
 ```
 
 Las pruebas contrastan valores conocidos, el cero absoluto, entradas inválidas y una conversión de ida y vuelta con fracción. Cada ejecución enlaza al commit correspondiente. No se utilizan credenciales, despliegues ni equipos propios.
+
+### Evidencia del piloto · 18 de diciembre de 2026
+
+[Primera ejecución en el PR](https://github.com/jokxer8/laboratorio-desarrollo-practico/actions/runs/50339080939) en Ubuntu 24.04 estándar, con los archivos de programa, pruebas y flujo del commit `911511d`:
+
+- **001 / Hola, mundo:** C 8/8, C++ 8/8, Bash 8/8 y SQLite 3/3, sin cambiar las rutas cubiertas.
+- **002 (C# con destino .NET 8):** compilación sin advertencias ni errores y **22/22** comprobaciones por consola. Incluye valores de referencia, temperaturas inválidas y una ida y vuelta. La prueba no equivale a validar la calculadora C# de 001.
