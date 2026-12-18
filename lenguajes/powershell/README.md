@@ -2,7 +2,7 @@
 
 [Ruta del laboratorio](../../README.md) · [Guía en palabras simples](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/sistemas-operativos/powershell)
 
-**Nivel:** básico · **Enfoque:** aprendizaje · **Validación:** Ejecución pendiente.
+**Nivel:** básico · **Enfoque:** aprendizaje · **Validación:** [8/8 comprobaciones en PowerShell 7.6.10](../../VERIFICACION.md#c-y-powershell--18-de-diciembre-de-2026).
 
 | Orden | Práctica | Qué consigues |
 |---|---|---|
