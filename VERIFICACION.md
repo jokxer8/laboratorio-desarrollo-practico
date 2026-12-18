@@ -20,3 +20,13 @@ python3 pruebas/verificar.py
 El [verificador](pruebas/verificar.py) compila con advertencias tratadas como errores, ejecuta los programas publicados y contrasta cada salida. La base de SQLite vive en memoria; no se crea un archivo de datos. Los ejecutables de prueba se eliminan al finalizar. No se requiere conexión de red.
 
 Conserva el comando, la versión de las herramientas y la salida si haces una validación en otro entorno.
+
+## Automatización y conversor 002
+
+[Pruebas del laboratorio en GitHub Actions](https://github.com/jokxer8/laboratorio-desarrollo-practico/actions/workflows/pruebas-laboratorio.yml) ejecuta dos trabajos independientes en Ubuntu estándar. El primero repite el verificador de arriba; **no** acredita las seis rutas pendientes de 001. El segundo compila y prueba la consola del conversor 002 con Python 3 y el SDK de .NET 8. Para repetirlo:
+
+```bash
+python3 pruebas/verificar_conversor_temperatura.py
+```
+
+Las pruebas contrastan valores conocidos, el cero absoluto, entradas inválidas y una conversión de ida y vuelta con fracción. Cada ejecución enlaza al commit correspondiente. No se utilizan credenciales, despliegues ni equipos propios.

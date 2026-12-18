@@ -6,17 +6,17 @@ Conservamos la numeración de la lista original, del **001 al 100**. **Hola, mun
 
 | Nivel | Desarrollos | Publicados | Completos |
 |---|---:|---:|---:|
-| [Fundamentos y lógica](plan/01-fundamentos.md) | 001–025 | 1 de 25 | 0 de 25 |
+| [Fundamentos y lógica](plan/01-fundamentos.md) | 001–025 | 2 de 25 | 0 de 25 |
 | [Datos, archivos y programación orientada a objetos](plan/02-datos-y-archivos.md) | 026–050 | 0 de 25 | 0 de 25 |
 | [Web, API y bases de datos](plan/03-web-y-datos.md) | 051–075 | 0 de 25 | 0 de 25 |
 | [Arquitectura y tiempo real](plan/04-arquitectura.md) | 076–100 | 0 de 25 | 0 de 25 |
-| **Total** | **100** | **1 publicado, 99 por publicar** | **0 de 100** |
+| **Total** | **100** | **2 publicados, 98 por publicar** | **0 de 100** |
 
-Cada nivel tiene **25 casillas**. Marcamos una cuando el código y las instrucciones estén publicados, las pruebas comprometidas hayan pasado y se pueda revisar la evidencia. **001** sigue sin marcar: una parte de sus rutas ya se ejecutó, pero quedan validaciones pendientes.
+Cada nivel tiene **25 casillas**. Marcamos una cuando el código y las instrucciones estén publicados, las pruebas comprometidas hayan pasado y se pueda revisar la evidencia. **001** sigue sin marcar: 11 rutas publicadas, 4 ejecutadas, 1 revisada manualmente y 6 pendientes. **002** tiene una primera entrega de temperatura; revisa la evidencia de sus pruebas antes de marcarlo.
 
 ## Próximo bloque
 
-1. **002 Conversor de unidades:** empieza con temperatura y comprueba conversiones de ida y vuelta.
+1. **002 Conversor de unidades:** [primera entrega de temperatura](lenguajes/csharp/03-conversor-temperatura/README.md), comprueba conversiones de ida y vuelta. Longitud y peso son extensiones opcionales.
 2. **003 Palíndromos:** normaliza el texto antes de compararlo.
 3. **004 Generador de contraseñas:** usa la biblioteca del lenguaje, sin almacenar claves.
 4. **005 Contador de texto:** define qué cuenta como palabra antes de medir.

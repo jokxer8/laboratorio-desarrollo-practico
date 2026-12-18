@@ -8,14 +8,15 @@ Practica con programas pequeños en español. Elige un lenguaje, ejecuta el prim
 
 ## Ruta de 100 desarrollos
 
-**1 de 100 publicado · 0 de 100 completos.** El [Plan Maestro](PLAN-MAESTRO.md) organiza cuatro niveles y tiene una casilla para cada proyecto. Solo se marca cuando la implementación y su evidencia están listas. La calculadora cuenta como el desarrollo **001**; «Hola, mundo» es el calentamiento y la organización física sigue siendo por lenguaje.
+**2 de 100 publicados · 0 de 100 completos.** El [Plan Maestro](PLAN-MAESTRO.md) organiza cuatro niveles y tiene una casilla para cada proyecto. Solo se marca cuando la implementación y su evidencia están listas. La calculadora cuenta como el desarrollo **001**; «Hola, mundo» es el calentamiento y la organización física sigue siendo por lenguaje.
 
 **Viste un error o una forma más clara de hacerlo?** Puedes [dejar una incidencia o proponer un cambio](CONTRIBUTING.md). Una explicación más sencilla o un caso de prueba que falte también cuentan.
 
 ## Empieza aquí
 
 **01 · Hola, mundo** → confirma que puedes obtener una salida.  
-**02 · Calculadora** → suma, resta, multiplica y divide; prueba qué pasa cuando el divisor es cero.
+**02 · Calculadora** → suma, resta, multiplica y divide; prueba qué pasa cuando el divisor es cero.  
+**03 · [Conversor de temperatura](lenguajes/csharp/03-conversor-temperatura/README.md)** → practica con Celsius, Fahrenheit y Kelvin en C#.
 
 | Ruta | Validación de la primera tanda |
 |---|---|
