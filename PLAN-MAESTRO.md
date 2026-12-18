@@ -12,7 +12,7 @@ Conservamos la numeración de la lista original, del **001 al 100**. **Hola, mun
 | [Arquitectura y tiempo real](plan/04-arquitectura.md) | 076–100 | 0 de 25 | 0 de 25 |
 | **Total** | **100** | **2 publicados, 98 por publicar** | **1 de 100** |
 
-Cada nivel tiene **25 casillas**. Marcamos una cuando el código y las instrucciones estén publicados, las pruebas comprometidas hayan pasado y se pueda revisar la evidencia. **001** sigue sin marcar: 11 rutas publicadas, 4 ejecutadas, 1 revisada manualmente y 6 pendientes. **002** completa el alcance de temperatura con [22 comprobaciones aprobadas](https://github.com/jokxer8/laboratorio-desarrollo-practico/actions/runs/50339080939).
+Cada nivel tiene **25 casillas**. Marcamos una cuando el código y las instrucciones estén publicados, las pruebas comprometidas hayan pasado y se pueda revisar la evidencia. **001** sigue sin marcar: 11 rutas publicadas, 6 ejecutadas, 1 revisada manualmente y 4 pendientes. **002** completa el alcance de temperatura con [22 comprobaciones aprobadas](https://github.com/jokxer8/laboratorio-desarrollo-practico/actions/runs/50339080939).
 
 ## Próximo bloque
 

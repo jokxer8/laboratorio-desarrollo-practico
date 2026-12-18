@@ -23,9 +23,9 @@ Practica con programas pequeños en español. Elige un lenguaje, ejecuta el prim
 | [Algoritmia](lenguajes/algoritmia/README.md) | Recorrido manual |
 | [C](lenguajes/c/README.md) | Ejecutada |
 | [C++](lenguajes/cpp/README.md) | Ejecutada |
-| [C#](lenguajes/csharp/README.md) | Ejecución pendiente |
+| [C#](lenguajes/csharp/README.md) | Ejecutada |
 | [Bash](lenguajes/bash/README.md) | Ejecutada |
-| [PowerShell](lenguajes/powershell/README.md) | Ejecución pendiente |
+| [PowerShell](lenguajes/powershell/README.md) | Ejecutada |
 | [SQL · SQLite](lenguajes/sql/README.md) | Ejecutada |
 | [SQL · MySQL](lenguajes/mysql/README.md) | Ejecución pendiente |
 | [SQL · PostgreSQL](lenguajes/postgresql/README.md) | Ejecución pendiente |

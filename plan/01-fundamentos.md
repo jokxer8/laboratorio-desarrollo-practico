@@ -7,7 +7,7 @@ Aprendizaje: entradas, valores, decisiones y ciclos.
 ## Lista de desarrollos
 
 - [ ] **001** · **Calculadora básica**. Suma, resta, multiplicación y división por consola.
-  - **Ruta:** 11 rutas publicadas. **Estado:** [Publicado: 4 ejecutadas, 1 revisada manualmente y 6 pendientes](../VERIFICACION.md).
+  - **Ruta:** 11 rutas publicadas. **Estado:** [Publicado: 6 ejecutadas, 1 revisada manualmente y 4 pendientes](../VERIFICACION.md).
   - **Comprobación:** 10 y 4 produce 14, 6, 40 y 2.5; divisor cero controlado.
 
 - [x] **002** · **Conversor de unidades**. Primera entrega: temperatura (Celsius, Fahrenheit y Kelvin). Longitud y peso quedan como extensiones opcionales.
