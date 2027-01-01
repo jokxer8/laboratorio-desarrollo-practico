@@ -2,6 +2,8 @@
 
 # Laboratorio de desarrollo práctico
 
+**Código público · práctica** · [Mapa de proyectos Jokxer](https://github.com/jokxer8/jokxer8/blob/main/docs/MAPA-DE-PROYECTOS.md) · [Guías para estudiar](https://github.com/jokxer8/guias-en-palabras-simples) · [Pruebas](VERIFICACION.md)
+
 Practica con programas pequeños en español. Elige un lenguaje, ejecuta el primer ejemplo y comprueba qué pasa cuando cambias los datos. Los ejemplos son originales y no necesitan servicios de pago ni datos personales.
 
 [Plan Maestro](PLAN-MAESTRO.md) · [Pruebas y resultados](VERIFICACION.md) · [Guías En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples)
